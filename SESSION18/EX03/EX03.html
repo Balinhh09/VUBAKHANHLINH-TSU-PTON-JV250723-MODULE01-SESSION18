@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+    }
+
+    .container {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .todo-list {
+        background-color: #ff5757;
+        padding: 25px;
+    }
+
+    .todo-title {
+        color: #fff;
+        padding: 15px 20px;
+        margin: -25px -25px 25px -25px;
+        text-align: center;
+        font-weight: bold;
+        font-size: 24px;
+    }
+
+    .input {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    #input-box {
+        flex: 1;
+        border: 1px solid #ddd;
+        padding: 12px;
+        font-size: 16px;
+        outline: none;
+    }
+
+    #add-button {
+        background-color: rgb(210, 210, 210);
+        color: rgba(91, 90, 90, 0.734);
+        border: none;
+        padding: 12px 25px;
+        cursor: pointer;
+        font-size: 16px;
+        margin-left: 10px;
+    }
+
+    #list-container {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    #list-container li {
+        background-color: #f8f9fa;
+        border-bottom: 1px solid #e9ecef;
+        padding: 12px 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;    
+        font-size: 16px;
+        color: #333;
+    }
+
+    #list-container li:last-child {
+        border-bottom: none;
+    }
+
+    #list-container li.checked {
+        color: #6c757d;
+        background-color: #e5e5e5;
+        text-decoration: line-through;
+    }
+
+    #list-container li.checked i.fa-check {
+        color: #ff5757;
+    }
+
+    #list-container li span.delete {
+        color: #999;
+        font-size: 14px;
+        padding: 5px;
+        margin-left: 10px;
+        cursor: pointer;
+    }
+
+    #list-container li span.delete:hover {
+        color: #ff5757;
+    }
+
+    #list-container li i.fa-check {
+        color: #e5e5e5;
+        margin-right: 10px;
+        font-size: 18px;
+    }
+
+    #list-container li.completed-style {
+        background-color: #ccc;
+        color: #777;
+        text-decoration: line-through;
+    }
+
+    #list-container li.completed-style i.fa-check {
+        color: #555;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div class="todo-list">
+            <h1 class="todo-title">Danh sách những việc cần làm trong năm</h1>
+            <div class="input">
+                <input type="text" id="input-box" placeholder="Title...">
+                <button id="add-button">Thêm</button>
+            </div>
+            <ul id="list-container"></ul>
+        </div>
+    </div>
+
+    <script src="EX03.js"></script>
+</body>
+
+</html>

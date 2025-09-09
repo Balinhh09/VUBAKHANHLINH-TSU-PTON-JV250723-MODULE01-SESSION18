@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .keyboard-container {
+            width: 100%;
+            max-width: 700px;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        #text-input {
+            width: 100%;
+            height: 70px;
+            padding: 15px;
+            font-size: 18px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            resize: none;
+            margin-bottom: 20px;
+        }
+
+        .keyboard .row {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .keyboard .row.last-row {
+            justify-content: flex-start;
+        }
+
+        .key {
+            background-color: #1a73e8;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 15px 20px;
+            font-size: 20px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            flex-grow: 1;
+        }
+
+        .keyboard .last-row .key {
+            flex-grow: 0;
+        }
+
+        .key:hover {
+            background-color: #155bb5;
+        }
+
+        .delete-key {
+            background-color: #f44336;
+        }
+
+        .delete-key:hover {
+            background-color: #d32f2f;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="keyboard-container">
+        <textarea id="text-input" placeholder="Nhập ở đây..."></textarea>
+        <div class="keyboard">
+            <div class="row">
+                <button class="key">A</button>
+                <button class="key">B</button>
+                <button class="key">C</button>
+                <button class="key">D</button>
+                <button class="key">E</button>
+                <button class="key">F</button>
+                <button class="key">G</button>
+                <button class="key">H</button>
+                <button class="key">I</button>
+                <button class="key">J</button>
+            </div>
+            <div class="row">
+                <button class="key">K</button>
+                <button class="key">L</button>
+                <button class="key">M</button>
+                <button class="key">N</button>
+                <button class="key">O</button>
+                <button class="key">P</button>
+                <button class="key">Q</button>
+                <button class="key">R</button>
+                <button class="key">S</button>
+                <button class="key">T</button>
+            </div>
+            <div class="row last-row">
+                <button class="key">U</button>
+                <button class="key">V</button>
+                <button class="key">W</button>
+                <button class="key">X</button>
+                <button class="key">Y</button>
+                <button class="key">Z</button>
+                <button class="key delete-key">Xóa</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="EX04.js"></script>
+</body>
+
+</html>
